@@ -1,0 +1,37 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #f5f5f5; color: #222; }
+.app { max-width: 900px; margin: 0 auto; padding: 16px; }
+nav { display: flex; gap: 8px; align-items: center; margin-bottom: 16px; }
+nav strong { margin-right: auto; font-size: 18px; }
+.box { background: #fff; border: 2px solid #222; padding: 16px; margin-bottom: 16px; }
+.box h3 { margin-top: 0; }
+.output { min-height: 420px; }
+pre { white-space: pre-wrap; word-wrap: break-word; font-size: 13px; background: #fafafa; padding: 12px; border: 1px solid #ddd; }
+.row { display: flex; gap: 8px; }
+.row input { flex: 1; }
+label input:not([type=radio]), .row input { display: block; padding: 8px; border: 1px solid #999; width: 100%; margin-top: 4px; }
+label { display: block; margin-bottom: 10px; font-size: 14px; }
+.radio { display: flex; gap: 16px; margin-bottom: 10px; }
+.radio label { display: flex; gap: 4px; align-items: center; }
+button { padding: 8px 14px; border: 2px solid #222; background: #222; color: #fff; cursor: pointer; }
+button:disabled { opacity: .5; cursor: default; }
+nav button { background: #fff; color: #222; }
+nav button.active { background: #222; color: #fff; }
+button.small { padding: 2px 8px; margin-left: 8px; font-size: 12px; }
+.muted { color: #777; }
+.error { color: #b00020; }
+.ok { color: #1b7f3b; }
+.source { font-size: 14px; }
+.actions { float: right; }
+.doc { font-family: Georgia, 'Segoe UI', serif; font-size: 15px; line-height: 1.6; color: #1f2937; border-top: 1px solid #e5e7eb; padding-top: 8px; }
+.doc h1 { font-size: 24px; border-bottom: 3px solid #1f3a5f; padding-bottom: 8px; color: #1f3a5f; }
+.doc h2 { font-size: 18px; color: #1f3a5f; border-bottom: 1px solid #d1d5db; padding-bottom: 4px; margin-top: 28px; }
+.doc blockquote { margin: 12px 0; padding: 8px 14px; background: #fff8e1; border-left: 4px solid #f5a623; }
+.doc table { width: 100%; border-collapse: collapse; margin: 12px 0; font-family: system-ui, sans-serif; font-size: 13px; }
+.doc th { background: #1f3a5f; color: #fff; text-align: left; padding: 8px; }
+.doc td { border: 1px solid #e5e7eb; padding: 8px; vertical-align: top; }
+.doc tr:nth-child(even) td { background: #f8fafc; }
+.doc code { background: #f1f5f9; padding: 1px 4px; border-radius: 3px; }
+.doc hr { border: none; border-top: 2px solid #e5e7eb; margin: 24px 0; }
+textarea { display: block; width: 100%; margin: 8px 0; padding: 8px; border: 1px solid #999; font-family: monospace; font-size: 13px; }
+.small-text { font-size: 13px; margin-top: 0; }

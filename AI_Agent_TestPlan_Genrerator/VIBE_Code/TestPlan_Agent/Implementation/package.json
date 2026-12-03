@@ -1,0 +1,22 @@
+{
+  "name": "testplan-agent",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vite build src/frontend",
+    "start": "node src/backend/server.js",
+    "dev:api": "node --watch src/backend/server.js",
+    "dev:ui": "vite src/frontend"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-markdown": "^9.1.0",
+    "remark-gfm": "^4.0.1",
+    "vite": "^6.0.0"
+  }
+}
